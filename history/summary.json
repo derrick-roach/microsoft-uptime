@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico",
     "slug": "microsoft-com",
     "status": "down",
-    "uptime": "93.58%",
-    "uptimeDay": "62.63%",
-    "uptimeWeek": "22.87%",
+    "uptime": "93.57%",
+    "uptimeDay": "54.47%",
+    "uptimeWeek": "22.42%",
     "uptimeMonth": "17.83%",
-    "uptimeYear": "88.63%",
+    "uptimeYear": "88.61%",
     "time": 734,
-    "timeDay": 8346,
-    "timeWeek": 2742,
-    "timeMonth": 2083,
+    "timeDay": 10006,
+    "timeWeek": 2881,
+    "timeMonth": 2121,
     "timeYear": 858,
     "dailyMinutesDown": {
       "2026-11-14": 950,
@@ -64,7 +64,7 @@
       "2026-12-14": 1440,
       "2026-12-17": 1204,
       "2026-12-18": 465,
-      "2026-12-19": 117
+      "2026-12-19": 237
     }
   },
   {
@@ -81,7 +81,7 @@
     "time": 207,
     "timeDay": 76,
     "timeWeek": 2068,
-    "timeMonth": 642,
+    "timeMonth": 662,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-05-14": 32
@@ -101,7 +101,7 @@
     "time": 116,
     "timeDay": 95,
     "timeWeek": 170,
-    "timeMonth": 197,
+    "timeMonth": 200,
     "timeYear": 105,
     "dailyMinutesDown": {
       "2026-09-10": 56,
@@ -122,7 +122,7 @@
     "time": 217,
     "timeDay": 27,
     "timeWeek": 87,
-    "timeMonth": 130,
+    "timeMonth": 133,
     "timeYear": 227,
     "dailyMinutesDown": {
       "2025-12-20": 17,
@@ -152,7 +152,7 @@
     "time": 231,
     "timeDay": 272,
     "timeWeek": 220,
-    "timeMonth": 245,
+    "timeMonth": 250,
     "timeYear": 229,
     "dailyMinutesDown": {
       "2026-04-09": 28,

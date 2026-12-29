@@ -4,17 +4,17 @@
     "url": "https://www.microsoft.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico",
     "slug": "microsoft-com",
-    "status": "up",
+    "status": "down",
     "uptime": "92.29%",
-    "uptimeDay": "0.01%",
-    "uptimeWeek": "8.49%",
-    "uptimeMonth": "10.51%",
+    "uptimeDay": "27.26%",
+    "uptimeWeek": "12.39%",
+    "uptimeMonth": "11.41%",
     "uptimeYear": "86.13%",
-    "time": 761,
-    "timeDay": 224,
-    "timeWeek": 2834,
-    "timeMonth": 3705,
-    "timeYear": 1035,
+    "time": 760,
+    "timeDay": 171,
+    "timeWeek": 2649,
+    "timeMonth": 3700,
+    "timeYear": 1034,
     "dailyMinutesDown": {
       "2026-11-14": 950,
       "2026-11-13": 1440,
@@ -73,7 +73,8 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1376,
-      "2026-12-28": 1272
+      "2026-12-28": 1272,
+      "2026-12-29": 0
     }
   },
   {
@@ -88,9 +89,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 207,
-    "timeDay": 120,
+    "timeDay": 0,
     "timeWeek": 131,
-    "timeMonth": 661,
+    "timeMonth": 677,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-05-14": 32
@@ -108,9 +109,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 116,
-    "timeDay": 345,
+    "timeDay": 0,
     "timeWeek": 185,
-    "timeMonth": 196,
+    "timeMonth": 195,
     "timeYear": 107,
     "dailyMinutesDown": {
       "2026-09-10": 56,
@@ -129,9 +130,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 217,
-    "timeDay": 29,
+    "timeDay": 0,
     "timeWeek": 138,
-    "timeMonth": 113,
+    "timeMonth": 110,
     "timeYear": 192,
     "dailyMinutesDown": {
       "2026-02-06": 20,
@@ -158,9 +159,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 231,
-    "timeDay": 278,
+    "timeDay": 0,
     "timeWeek": 241,
-    "timeMonth": 245,
+    "timeMonth": 246,
     "timeYear": 227,
     "dailyMinutesDown": {
       "2026-04-09": 28,
@@ -180,10 +181,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 264,
-    "timeDay": 454,
+    "timeDay": 0,
     "timeWeek": 269,
-    "timeMonth": 241,
-    "timeYear": 224,
+    "timeMonth": 239,
+    "timeYear": 223,
     "dailyMinutesDown": {
       "2026-03-06": 57,
       "2026-04-01": 91

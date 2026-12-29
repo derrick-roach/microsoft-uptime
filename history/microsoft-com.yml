@@ -1,7 +1,7 @@
 url: https://www.microsoft.com
-status: up
-code: 200
-responseTime: 280
-lastUpdated: 2026-12-28T21:12:13.614Z
+status: down
+code: 403
+responseTime: 62
+lastUpdated: 2026-12-29T03:44:51.169Z
 startTime: 2025-03-12T01:18:40.616Z
 generator: Upptime <https://github.com/upptime/upptime>
